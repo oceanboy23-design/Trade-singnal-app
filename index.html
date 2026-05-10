@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#111827" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Trade Signals" />
+  <title>Trade Signals</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Mobile Signal Dashboard</p>
+        <h1>Trade Signals</h1>
+        <p class="sub">BTC/USD • EUR/USD • GBP/USD</p>
+      </div>
+      <div class="status-dot" id="appStatus"></div>
+    </section>
+
+    <section class="cards" id="signalCards"></section>
+
+    <section class="panel">
+      <h2>Settings</h2>
+      <label>
+        API URL
+        <input id="apiUrl" placeholder="Example: https://your-server.com/signals" />
+      </label>
+      <div class="buttons">
+        <button id="saveBtn">Save</button>
+        <button id="refreshBtn">Refresh</button>
+      </div>
+      <p class="hint">
+        Without an API, this app shows demo signals. Later you can connect your Python bot/server.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Install on iPhone</h2>
+      <p class="steps">Open this page in Safari → tap Share → Add to Home Screen.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0b1120;
+  color: #f9fafb;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 22px 16px 40px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 18px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #93c5fd;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.sub {
+  margin: 10px 0 0;
+  color: #d1d5db;
+}
+
+.status-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #22c55e;
+  box-shadow: 0 0 0 8px rgba(34,197,94,0.15);
+}
+
+.cards {
+  margin-top: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.card {
+  padding: 18px;
+  border-radius: 24px;
+  background: #111827;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pair {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.signal {
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.buy {
+  background: rgba(34,197,94,0.18);
+  color: #86efac;
+}
+
+.sell {
+  background: rgba(239,68,68,0.18);
+  color: #fca5a5;
+}
+
+.wait {
+  background: rgba(245,158,11,0.18);
+  color: #fcd34d;
+}
+
+.price {
+  margin-top: 14px;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.reason {
+  margin-top: 8px;
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+.time {
+  margin-top: 10px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.panel {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 24px;
+  background: #111827;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: #cbd5e1;
+}
+
+input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: #020617;
+  color: white;
+  font-size: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+button {
+  flex: 1;
+  border: 0;
+  border-radius: 14px;
+  padding: 13px 14px;
+  font-weight: 800;
+  color: #111827;
+  background: #60a5fa;
+}
+
+button:nth-child(2) {
+  background: #e5e7eb;
+}
+
+.hint, .steps {
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+@media (display-mode: standalone) {
+  body {
+    padding-top: env(safe-area-inset-top);
+  }
+}
